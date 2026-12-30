@@ -1,0 +1,13 @@
+{
+  "name": "my-ai-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small image and video studio that runs on your own computer with your own fal key.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node check.mjs",
+    "test": "node --test test.mjs"
+  }
+}

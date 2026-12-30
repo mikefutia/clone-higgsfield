@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My AI Studio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <strong id="name"></strong>
+    <nav aria-label="What to make">
+      <button type="button" data-tab="image">Images</button>
+      <button type="button" data-tab="video">Videos</button>
+    </nav>
+    <div class="right">
+      <span id="spent"></span>
+      <button type="button" class="quiet" id="change-key">API key</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="gallery"></div>
+    <section id="empty" hidden>
+      <h1></h1>
+      <p></p>
+      <div id="ideas"></div>
+    </section>
+  </main>
+
+  <form id="dock">
+    <div id="pictures"></div>
+    <textarea id="prompt" rows="2" aria-label="Prompt"></textarea>
+    <div class="controls">
+      <button type="button" class="chip" id="add">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg><span></span>
+      </button>
+      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" multiple hidden>
+      <label class="chip">Model <select id="model"></select></label>
+      <label class="chip" id="ratio-chip">Shape <select id="ratio"></select></label>
+      <label class="chip">Size <select id="size"></select></label>
+      <label class="chip" id="seconds-chip">Length <select id="seconds"></select></label>
+      <label class="chip">How many <select id="count"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      <button type="submit" id="go"></button>
+    </div>
+    <p id="note"></p>
+    <p id="problem" role="alert" hidden></p>
+  </form>
+
+  <dialog id="key-dialog" aria-labelledby="key-title">
+    <form id="key-form">
+      <h2 id="key-title">Connect your fal account</h2>
+      <p>fal runs the image and video models, and you pay them directly for what you make.</p>
+      <ol>
+        <li>Sign up at <a href="https://fal.ai" target="_blank" rel="noopener">fal.ai</a> and add a few dollars of credit.</li>
+        <li>Create a key at <a href="https://fal.ai/dashboard/keys" target="_blank" rel="noopener">fal.ai/dashboard/keys</a>.</li>
+        <li>Paste it here.</li>
+      </ol>
+      <input id="key" type="password" autocomplete="off" spellcheck="false" aria-label="fal API key" placeholder="Paste your fal key">
+      <p class="small">Your key is saved in a file called .env in this folder. It's only ever sent to fal.</p>
+      <p class="error" role="alert" hidden></p>
+      <div class="row"><button type="button" class="quiet" data-close>Not now</button><button type="submit">Connect</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="viewer" aria-label="Your result">
+    <div id="stage"></div>
+    <aside>
+      <h2></h2>
+      <p id="details" class="small"></p>
+      <p id="full-prompt"></p>
+      <div id="actions"></div>
+    </aside>
+  </dialog>
+</body>
+</html>
