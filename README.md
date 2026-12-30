@@ -1,5 +1,7 @@
 # Clone Higgsfield
 
+**By Mike Futia. [Join SCALE AI, my Skool community for making ads with AI](https://www.skool.com/scale-ai/about).**
+
 A free Claude Code skill that sets up your own AI image and video studio. It runs on your computer, and you pay the model provider directly for what you make.
 
 ## What you get
@@ -47,6 +49,12 @@ Claude sets it up and shows you where to paste your fal key. Don't paste the key
 
 We already did. [See ScaleBot next to Higgsfield](https://tryscalebot.ai/compare/higgsfield).
 
+## Author
+
+Made by **Mike Futia**, founder of **SCALE AI**, a Skool community for DTC brands and agencies making ads with AI. Premium members get ScaleBot, the full version of what this skill starts.
+
+**[Join SCALE AI on Skool](https://www.skool.com/scale-ai/about)**
+
 ---
 
-MIT License. Made by SCALE AI / Mike Futia. Not affiliated with or endorsed by Higgsfield or fal. No Higgsfield code or artwork is included.
+MIT License. Not affiliated with or endorsed by Higgsfield or fal. No Higgsfield code or artwork is included.
